@@ -1,7 +1,7 @@
 import socket
 
 def connect_ssh(host, port):
-    # BUG: port salah, seharusnya 22
+    # fixed: port SSH standar
     s = socket.socket()
-    s.connect((host, 2222))
+    s.connect((host, 22))
     return s
